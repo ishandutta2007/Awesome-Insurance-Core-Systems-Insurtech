@@ -69,67 +69,67 @@ The global **Insurance Core Systems** market is valued at approximately **$14B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
+- **[PaddleOCR (`PaddlePaddle/PaddleOCR`)](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub_Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
   Automated OCR extraction of policy declarations, medical bills, repair estimates, and FNOL claim documents.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source smart spreadsheet and database platform useful for building lightweight policy registers, bordereaux tracking, and claims intake tables.
 
-- **[Odoo Community Insurance & ERP (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Insurance & ERP (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and CRM suite adaptable for insurance brokerages and MGAs to manage client policies, recurring premium invoicing, commissions, and accounting.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   OCR indexing and archiving of policy binders, underwriting files, and claim evidence packets.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 100% open-source ERP providing double-entry accounting, multi-currency premium receivables, agent commission payouts, and custom DocType policy/claim workflows.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   MIT-licensed durable execution platform ideal for long-running insurance policy lifecycles, renewal orchestration, and multi-step claims adjudication.
 
-- **[Flowable (`flowable/flowable-engine`)](https://github.com/flowable/flowable-engine)** [![GitHub Stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
+- **[Flowable (`flowable/flowable-engine`)](https://github.com/flowable/flowable-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
   Apache-2.0 BPMN 2.0, CMMN case management, and DMN decision engine ideal for orchestrating First Notice of Loss (FNOL), claims investigations, and underwriting referral workflows.
 
-- **[Apache KIE / Drools (`apache/incubator-kie-drools`)](https://github.com/apache/incubator-kie-drools)** [![GitHub Stars](https://img.shields.io/github/stars/apache/incubator-kie-drools?style=social&color=white)](https://github.com/apache/incubator-kie-drools/stargazers)  
+- **[Apache KIE / Drools (`apache/incubator-kie-drools`)](https://github.com/apache/incubator-kie-drools)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/incubator-kie-drools?style=social&color=white)](https://github.com/apache/incubator-kie-drools/stargazers)  
   Apache-2.0 industry-standard rule engine and DMN (Decision Model and Notation) platform used across enterprise insurance cores for automated risk scoring, pricing, and straight-through claims triage.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Apache-2.0 subscription billing and recurring payment engine adaptable for monthly/annual policy installment billing and dunning.
 
-- **[Camunda / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Camunda / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   Open-source process orchestration platform automating multi-step policy issuance, mid-term adjustments, renewals, and claims settlement state machines.
 
-- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub Stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
+- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub_Stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
   MIT-licensed high-performance Rust/Node/Python business rules engine and visual decision-table editor ideal for low-latency insurtech quote rating and eligibility checks.
 
-- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub Stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
+- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub_Stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
   Apache-2.0 metadata-driven low-code platform used by MGAs and brokers to build custom agency management portals, policy registers, and automated service workflows.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Apache-2.0 programmable financial ledger and Numscript engine automating multi-party insurance premium waterfalls, MGA/carrier splits, and escrow accounts.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   MIT-licensed open-source guided-interview and document assembly system used to generate dynamic insurance policy schedules, endorsements, certificates of insurance (COI), and claim forms.
 
-- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Apache-2.0 open-source double-entry financial ledger engineered for tracking policy premiums, unearned premium reserves, broker commissions, reinsurance splits, and claim payouts.
 
-- **[chainladder-python (`casact/chainladder-python`)](https://github.com/casact/chainladder-python)** [![GitHub Stars](https://img.shields.io/github/stars/casact/chainladder-python?style=social&color=white)](https://github.com/casact/chainladder-python/stargazers)  
+- **[chainladder-python (`casact/chainladder-python`)](https://github.com/casact/chainladder-python)** [![GitHub_Stars](https://img.shields.io/github/stars/casact/chainladder-python?style=social&color=white)](https://github.com/casact/chainladder-python/stargazers)  
   MPL-2.0 official Casualty Actuarial Society (CAS) open-source library for P&C loss reserving, IBNR development triangles, Mack/Bootstrap stochastic models, and claims analytics.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Modeling statutory social insurance, health coverage eligibility, and parametric benefit formulas as testable Python rules.
 
-- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub Stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
+- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub_Stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
   MIT-licensed open-source Python actuarial modeling library providing transparent cash-flow projection models for life insurance, annuities, mortality valuation, and solvency testing.
 
-- **[OpenL Tablets (`openl-tablets/openl-tablets`)](https://github.com/openl-tablets/openl-tablets)** [![GitHub Stars](https://img.shields.io/github/stars/openl-tablets/openl-tablets?style=social&color=white)](https://github.com/openl-tablets/openl-tablets/stargazers)  
+- **[OpenL Tablets (`openl-tablets/openl-tablets`)](https://github.com/openl-tablets/openl-tablets)** [![GitHub_Stars](https://img.shields.io/github/stars/openl-tablets/openl-tablets?style=social&color=white)](https://github.com/openl-tablets/openl-tablets/stargazers)  
   LGPL-2.1 open-source Business Rules Management System (BRMS) widely adopted by P&C and Life insurers to author, test, and execute complex rating tables and underwriting rules in Excel-like decision grids.
 
-- **[modelx (`fumitoh/modelx`)](https://github.com/fumitoh/modelx)** [![GitHub Stars](https://img.shields.io/github/stars/fumitoh/modelx?style=social&color=white)](https://github.com/fumitoh/modelx/stargazers)  
+- **[modelx (`fumitoh/modelx`)](https://github.com/fumitoh/modelx)** [![GitHub_Stars](https://img.shields.io/github/stars/fumitoh/modelx?style=social&color=white)](https://github.com/fumitoh/modelx/stargazers)  
   LGPL-3.0 Python framework for building auditable, object-oriented actuarial models used in life, health, and P&C reserve calculations and product pricing.
 
-- **[OpenUnderwriter (`OpenUnderwriter/OpenUnderwriter`)](https://github.com/OpenUnderwriter/OpenUnderwriter)** [![GitHub Stars](https://img.shields.io/github/stars/OpenUnderwriter/OpenUnderwriter?style=social&color=white)](https://github.com/OpenUnderwriter/OpenUnderwriter/stargazers)  
+- **[OpenUnderwriter (`OpenUnderwriter/OpenUnderwriter`)](https://github.com/OpenUnderwriter/OpenUnderwriter)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenUnderwriter/OpenUnderwriter?style=social&color=white)](https://github.com/OpenUnderwriter/OpenUnderwriter/stargazers)  
   AGPL-3.0 full-lifecycle open-source Insurance Policy Administration System (PAS) supporting multi-line quoting, underwriting rules, policy endorsements, billing, claims, and document generation.
 
 ## ⭐ Star History
